@@ -14,7 +14,7 @@ export default [
       globals: globals.browser,
       parserOptions: {
         ecmaFeatures: {
-          jsx: true, // 👈 Enable JSX parsing explicitly
+          jsx: true,
         },
       },
     },

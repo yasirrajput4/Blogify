@@ -14,7 +14,7 @@ function PostCard({ $id, title, featuredImage }) {
           group-hover:border-terracotta group-hover:-translate-y-0.5 group-hover:shadow-md
         "
       >
-        <div className="w-full aspect-[16/10] overflow-hidden bg-rule">
+        <div className="w-full aspect-16/10 overflow-hidden bg-rule">
           <img
             src={appwriteService.getFilePreview(featuredImage)}
             alt={title}

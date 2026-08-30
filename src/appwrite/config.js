@@ -14,7 +14,7 @@ export class Service {
     this.bucket = new Storage(this.client);
   }
 
-  // ── Posts ────────────────────────────────────────────────────────────────
+  // Posts
 
   async createPost({ title, slug, content, featuredImage, status, userId }) {
     try {
@@ -82,7 +82,7 @@ export class Service {
     }
   }
 
-  // ── Files ────────────────────────────────────────────────────────────────
+  // Files
 
   async uploadFile(file) {
     try {
