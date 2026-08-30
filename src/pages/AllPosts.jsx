@@ -23,7 +23,7 @@ function AllPosts() {
           <div className="flex flex-wrap -m-2">
             {Array.from({ length: 8 }).map((_, i) => (
               <div key={i} className="p-2 w-1/2 sm:w-1/3 lg:w-1/4">
-                <div className="skeleton rounded-lg aspect-[16/10] mb-3" />
+                <div className="skeleton rounded-lg aspect-16/10 mb-3" />
                 <div className="skeleton rounded h-4 w-3/4" />
               </div>
             ))}

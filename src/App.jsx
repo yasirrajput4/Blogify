@@ -26,7 +26,6 @@ function App() {
   if (loading) {
     return (
       <div className="min-h-screen bg-paper flex items-center justify-center">
-        {/* Minimal ink-colored spinner — no extra dependencies */}
         <div className="w-6 h-6 rounded-full border-2 border-rule border-t-ink animate-spin" />
       </div>
     );

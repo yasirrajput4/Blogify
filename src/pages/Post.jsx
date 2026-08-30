@@ -1,4 +1,4 @@
-import  { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import appwriteService from "../appwrite/config";
 import Button from "../components/Button";
@@ -56,7 +56,7 @@ export default function Post() {
           <div className="max-w-3xl mx-auto">
             <div className="skeleton rounded h-4 w-24 mb-6" />
             <div className="skeleton rounded h-10 w-3/4 mb-8" />
-            <div className="skeleton rounded-lg aspect-[16/9] mb-10" />
+            <div className="skeleton rounded-lg aspect-video mb-10" />
             <div className="space-y-3">
               <div className="skeleton rounded h-4 w-full" />
               <div className="skeleton rounded h-4 w-full" />
