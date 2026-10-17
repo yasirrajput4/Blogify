@@ -1,7 +1,10 @@
 import React, { useId } from "react";
 import PropTypes from "prop-types";
 
-function Select({ options, label, className = "", ...props }, ref) {
+const Select = React.forwardRef(function Select(
+  { options, label, className = "", ...props },
+  ref,
+) {
   const id = useId();
   return (
     <div className="w-full">
@@ -35,7 +38,7 @@ function Select({ options, label, className = "", ...props }, ref) {
       </select>
     </div>
   );
-}
+});
 
 Select.propTypes = {
   options: PropTypes.arrayOf(PropTypes.string),
@@ -43,4 +46,4 @@ Select.propTypes = {
   className: PropTypes.string,
 };
 
-export default React.forwardRef(Select);
+export default Select;
