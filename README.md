@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/📝-Blogify-C1502E?style=for-the-badge&labelColor=1F1B16&color=C1502E" alt="Blogify" />
 </h1>
 
-<p><strong>A production-ready, full-stack blogging platform built with React + Appwrite.</strong><br/>
+<p><strong>A full-stack blogging platform built with React + Appwrite.</strong><br/>
 Write beautifully. Publish instantly. Read with intention.</p>
 
 <p>
